@@ -1,0 +1,21 @@
+# Water Allocation Blockchain System
+# Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Data Science
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Ethereum/Blockchain Development
+eth-brownie>=1.19.0
+
+# Utilities (included with brownie but listed for clarity)
+web3>=6.0.0
+
+# Optional: For enhanced development
+ipython>=8.0.0
+jupyter>=1.0.0
